@@ -43,7 +43,7 @@ FB_UPLOAD_MODE = "AUTO"
 DRIVE_FOLDERS = [
     {
         "folder_id": "1GmFpEtNuRaJK3yQiJK3XdG1fpW_3JNO5",
-        "attribution": """GIFTS FOR HIM 🎄 Christmas present ideas for men boys 2026 | Tech, Games, Sports
+        "attribution": """Original Video: GIFTS FOR HIM 🎄 Christmas present ideas for men boys 2026 | Tech, Games, Sports
 Creator: Freya Farrington
 Source: https://www.youtube.com/watch?v=fJPAh4Fi-ig
 License: Creative Commons Attribution (CC BY).""",
