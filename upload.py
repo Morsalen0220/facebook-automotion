@@ -43,9 +43,9 @@ FB_UPLOAD_MODE = "AUTO"
 DRIVE_FOLDERS = [
     {
         "folder_id": "1GmFpEtNuRaJK3yQiJK3XdG1fpW_3JNO5",
-        "attribution": """Original Video: Ad Astra Muse - Nozima Qadamova (4K) | Early Bloomer (E65)
-Creator: Ad Astra
-Source: https://www.youtube.com/watch?v=IN6RBu-j6JQ
+        "attribution": """GIFTS FOR HIM 🎄 Christmas present ideas for men boys 2026 | Tech, Games, Sports
+Creator: Freya Farrington
+Source: https://www.youtube.com/watch?v=fJPAh4Fi-ig
 License: Creative Commons Attribution (CC BY).""",
     },
     {
